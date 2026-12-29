@@ -13,6 +13,7 @@ public:
             while(!dq.empty() && nums[dq.back()] < nums[i]) {
                 dq.pop_back();
             }
+            
             dq.push_back(i);
             // store answer
             if(i >= k - 1) {
