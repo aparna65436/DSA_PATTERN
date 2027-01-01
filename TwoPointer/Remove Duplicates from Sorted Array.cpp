@@ -10,6 +10,7 @@ public:
                 low++;
                 res++;
             }
+            
             high++;
         }
         return res;
